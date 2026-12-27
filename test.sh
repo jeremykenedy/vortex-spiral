@@ -4,6 +4,7 @@ ROOT="$(cd "$(dirname "$0")" && pwd)"
 OUT="$ROOT/build/tests"
 mkdir -p "$OUT"
 javac -source 8 -target 8 -d "$OUT" \
+  "$ROOT/src/com/jeremykenedy/vortexspiral/SpaceControls.java" \
   "$ROOT/src/com/jeremykenedy/vortexspiral/VortexOptions.java" \
   "$ROOT/src/com/jeremykenedy/vortexspiral/SettingsValues.java" \
   "$ROOT/tests/VortexOptionsTest.java"

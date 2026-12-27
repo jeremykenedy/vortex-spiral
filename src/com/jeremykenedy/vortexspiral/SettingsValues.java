@@ -11,7 +11,7 @@ public final class SettingsValues {
     if ("brightness".equals(key)) return oneOf(value, "dim", "balanced", "bright", "random");
     if ("shape".equals(key)) return oneOf(value, "tight", "open", "random");
     if ("randomize_all".equals(key)) return oneOf(value, "true", "false");
-    return false;
+    return SpaceControls.supported(key, value);
   }
 
   private static boolean oneOf(String value, String... allowed) {

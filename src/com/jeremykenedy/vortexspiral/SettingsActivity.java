@@ -77,6 +77,14 @@ public final class SettingsActivity extends Activity {
         new String[] {"tight", "open", "random"},
         new String[] {"Tight", "Open", "Random"},
         "tight");
+    for (String[] row : SpaceControls.VALUES) {
+      String[] values = row[3].split("\\|");
+      String[] labels = values.clone();
+      for (int i = 0; i < labels.length; i++)
+        labels[i] =
+            labels[i].substring(0, 1).toUpperCase(java.util.Locale.ROOT) + labels[i].substring(1);
+      addChoice(content, row[1], row[0], values, labels, row[2]);
+    }
     CheckBox randomize = new CheckBox(this);
     randomize.setText("Randomize all settings each time the screensaver starts");
     randomize.setTextSize(18);

@@ -15,7 +15,7 @@ java { sourceCompatibility = JavaVersion.VERSION_1_8; targetCompatibility = Java
 sourceSets {
     main.java {
         srcDirs = ['src/com/jeremykenedy/vortexspiral']
-        include 'VortexOptions.java', 'SettingsValues.java'
+        include 'VortexOptions.java', 'SettingsValues.java', 'SpaceControls.java', 'TunnelGeometry.java'
     }
     test.java { srcDirs = ['coverage-tests', 'tests'] }
 }

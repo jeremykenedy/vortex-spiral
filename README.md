@@ -41,20 +41,20 @@
 
 ## Privacy
 
-The app does not request network permission and contains no ads, analytics, telemetry, crash reporting, or tracking code. The spiral ribbons and stars are rendered locally from Canvas primitives. The standalone installer contacts GitHub only after you start an install or update to fetch the current release APK and its checksum; it does not send device or usage data.
+The app does not request network permission and contains no ads, analytics, telemetry, crash reporting, or tracking code. The tunnel and particles are rendered locally with OpenGL ES. The standalone installer contacts GitHub only after you start an install or update to fetch the current release APK and its checksum; it does not send device or usage data.
 
 ## Features
 
-- Continuously turning spiral ribbons with a gently drifting center and twinkling stars.
-- Glacial blue, synthwave, neon green, and solar gold color palettes.
-- A few, handful, many, or a ton of spiral arms; slow, natural, or fast movement; dim, balanced, or bright glow.
-- Tight or open spiral winding, with random selection for each setting or all settings at startup.
-- D-pad-friendly settings and a documented settings provider for host applications.
-- Native Android DreamService for compatible TV screensaver managers.
+| Feature | What it does | Guide |
+| --- | --- | --- |
+| Tunnel travel | A shaded 3D surface with helical light and traveling dust. | [Preview](docs/SCREENSHOTS.md) |
+| Materials | Iridescent, chrome, obsidian or luminous surfaces. | [Surface controls](docs/CONFIGURATION.md#camera-and-rendering-controls) |
+| Shape and camera | Round, hexagonal or fluted tunnels with motion, lens and twist choices. | [Camera settings](docs/CONFIGURATION.md) |
+| TV controls | Frame rate, haze, particle density and an optional moving clock. | [Configuration](docs/CONFIGURATION.md) |
 
 ## Requirements
 
-- Android 6.0 (API 23) or later.
+- Android 6.0 (API 23) or later with OpenGL ES 2.0 support.
 - A device with Android DreamService screensaver support.
 - Android SDK platform 36 and build-tools 36.0.0 for source builds.
 
@@ -70,13 +70,9 @@ Open Vortex Spiral from the TV launcher to change its settings. Options are save
 
 ## Screenshots
 
-<p align="center">
-    <img src="art/screenshots/vortex-spiral-preview.png" alt="Glacial-blue spiral ribbons winding into a dark center" width="100%">
-</p>
+[![Vortex Spiral 1.1.0 running on Google TV API 34](art/screenshots/scene-1.1.0-api34.png)](docs/SCREENSHOTS.md)
 
-<p align="center"><img src="art/screenshots/settings-android-tv.png" alt="Remote-friendly Vortex Spiral settings" width="100%"></p>
-
-This 1920 by 1080 screenshot was captured from the running Vortex Spiral preview activity on an Android TV emulator. The in-app DreamService preview image is generated from the same running scene.
+[View the moving scene and settings](docs/SCREENSHOTS.md). These captures come from the running Android TV application.
 
 ## Building and testing
 
@@ -90,6 +86,9 @@ bash scripts/test-coverage.sh
 The build uses the Android SDK and JDK. It generates a local signing key on the first build; keep the key and password outside the repository for future signed updates. See [building](docs/BUILDING.md), [testing](docs/TESTING.md), and [architecture](docs/ARCHITECTURE.md).
 
 ## Documentation
+
+- [Scene and settings gallery](docs/SCREENSHOTS.md)
+- [Version 1.1.0](docs/releases/v1.1.0.md)
 
 - [Installation, update, and removal](docs/INSTALLATION.md)
 - [Configuration and settings provider](docs/CONFIGURATION.md)

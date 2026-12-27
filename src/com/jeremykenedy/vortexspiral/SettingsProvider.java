@@ -81,6 +81,8 @@ public final class SettingsProvider extends ContentProvider {
           "true|false",
           false
         });
+    for (String[] row : SpaceControls.VALUES)
+      cursor.addRow(new Object[] {row[0], row[1], "choice", row[2], row[3], false});
     return cursor;
   }
 
@@ -96,6 +98,8 @@ public final class SettingsProvider extends ContentProvider {
         new Object[] {
           "randomize_all", Boolean.toString(preferences.getBoolean("randomize_all", false))
         });
+    for (String[] row : SpaceControls.VALUES)
+      cursor.addRow(new Object[] {row[0], preferences.getString(row[0], row[2])});
     return cursor;
   }
 
